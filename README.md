@@ -32,7 +32,7 @@ Moves Deno KV apps to Cloudflare: a `Deno.Kv`-compatible client on a SQLite Dura
 
 ### Automation
 
-**[Watch 16 systems running](https://basartuncay.github.io/automation/)**: each one recorded from the real software and tested end to end in Docker.
+**[Watch 16 systems running](https://basartuncay.github.io/automation/)**: each one recorded from the real software and tested end to end in Docker. The source of all 31 projects is open: [47 CI jobs](https://github.com/basartuncay/automation-portfolio/actions/workflows/tests.yml), 236 unit tests plus the Docker end-to-end runs.
 
 | System | What it does |
 |---|---|
@@ -42,6 +42,13 @@ Moves Deno KV apps to Cloudflare: a `Deno.Kv`-compatible client on a SQLite Dura
 | [**Stock Sync**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/stock-sync) | One stock ledger for Shopify, Amazon and the warehouse |
 
 All of them: [automation-portfolio](https://github.com/basartuncay/automation-portfolio).
+
+### Also open
+
+- [**scamcheck**](https://github.com/basartuncay/scamcheck) ([live](https://flatscamcheck.de)): paste a flat ad or a message and see which known rental-scam patterns it contains, each with an official source. Runs fully in the browser and sends nothing anywhere.
+- [**untrusted-notes-hook**](https://github.com/basartuncay/untrusted-notes-hook): a Claude Code hook that tells the agent when a note came from the web, so its text is treated as data. Standard library only, [13 tests](https://github.com/basartuncay/untrusted-notes-hook/actions/workflows/ci.yml).
+- [**EconoAgent**](https://github.com/basartuncay/EconoAgent): an agent on Claude tool use that fetches market data, fits ARMA-EGARCH and writes a report. [43 tests](https://github.com/basartuncay/EconoAgent/actions/workflows/ci.yml). Research and education only.
+- [**PlaylistBridge**](https://github.com/basartuncay/PlaylistBridge): moves a YouTube Music playlist to Spotify with fuzzy matching and resumable runs. [67 tests](https://github.com/basartuncay/PlaylistBridge/actions/workflows/ci.yml).
 
 ### A product, code private
 
