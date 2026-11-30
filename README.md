@@ -1,35 +1,56 @@
-### Hi, I'm Basar 👋
+<p><img src="assets/banner.svg" width="100%" alt="Basar Tuncay. Agent security and automation. Tests in CI, attacks blocked in the published corpus, and open-source repositories: the numbers are repeated with links below."></p>
 
-I build **automations that run unattended and ask a person only when it matters**: integrations between shops, CRMs, payment and accounting tools, AI agents with limits enforced in code, and data pipelines with tests that stop bad numbers. Based in Karlsruhe, Germany; working in English, German and Turkish.
+I build **security layers for LLM agents** and **back-office automations that run unattended**. Computer science student at KIT, Karlsruhe. English, German, Turkish.
 
-**▶ [Watch the systems running](https://basartuncay.github.io/)**: 16 projects, each recorded from the real software, each tested end to end in CI.
+Every number on this page links to the place where you can check it.
 
-#### A few of them
+### Agent security
 
-| | |
+[**Firebreak**](https://github.com/basartuncay/firebreak)<br>
+A gateway for MCP that stops untrusted tool output from turning into agent actions. Deterministic rules, human approval for the rest.<br>
+[63 of 73 attacks blocked, 9 of 10 benign tasks allowed, misses listed](https://github.com/basartuncay/firebreak#results) · [npm](https://www.npmjs.com/package/mcp-firebreak) · the source re-opens when an independent security audit, now in its third round, signs it off
+
+[**Cordon**](https://github.com/basartuncay/Cordon) &nbsp;[![CI](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml)<br>
+A CaMeL-style mail and calendar agent: provenance tracking plus a policy engine without an LLM in the decision.<br>
+[378 tests](https://github.com/basartuncay/Cordon/tree/main/tests) · [results, negative findings included](https://github.com/basartuncay/Cordon/blob/main/docs/results.md) · [predictions registered before the runs](https://github.com/basartuncay/Cordon/blob/main/docs/preregistration-v0.2.1.md)
+
+[**CodeAtlas**](https://github.com/basartuncay/CodeAtlas) &nbsp;[![CI](https://github.com/basartuncay/CodeAtlas/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/CodeAtlas/actions/workflows/ci.yml)<br>
+Dependency graph, coupling and Git churn fused into one hotspot score. A validator rejects LLM findings whose cited module or number does not match the computed model.<br>
+[108 tests](https://github.com/basartuncay/CodeAtlas/actions/workflows/ci.yml) · [4 decision records](https://github.com/basartuncay/CodeAtlas/tree/main/docs/adr) · analyses itself in CI
+
+What I claim and what I do not: these tools reduce a measured attack rate on a published corpus. None of them "solves" prompt injection, and each README has a limits section.
+
+### Infrastructure tools
+
+[**certcadence**](https://github.com/basartuncay/certcadence) &nbsp;[![ci](https://github.com/basartuncay/certcadence/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/certcadence/actions/workflows/ci.yml)<br>
+Says which of your domains will break when TLS certificate lifetimes shrink (200, 100, 47 days), read from Certificate Transparency logs and a live handshake. Python standard library only.<br>
+[72 tests](https://github.com/basartuncay/certcadence/tree/main/tests) · [how the inference works, and its limits](https://github.com/basartuncay/certcadence#how-the-inference-works)
+
+[**kvport**](https://github.com/basartuncay/kvport) &nbsp;[![test](https://github.com/basartuncay/kvport/actions/workflows/test.yml/badge.svg)](https://github.com/basartuncay/kvport/actions/workflows/test.yml)<br>
+Moves Deno KV apps to Cloudflare: a `Deno.Kv`-compatible client on a SQLite Durable Object, plus a CLI to scan, export, import and verify.<br>
+[153 conformance cases run against real Deno and against workerd](https://github.com/basartuncay/kvport/blob/main/COMPAT.md) · 274 Deno tests and 212 workerd tests
+
+### Automation
+
+**[Watch 16 systems running](https://basartuncay.github.io/automation/)**: each one recorded from the real software and tested end to end in Docker.
+
+| System | What it does |
 |---|---|
-| [**Ops Agent**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/ops-agent) | Back-office AI agent (Claude tool use + MCP): refunds and restocks with limits in code, manager approvals, traces, evals |
-| [**Stock Sync**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/stock-sync) | One stock ledger for Shopify, Amazon and the warehouse; a sell-out reaches the other channel in under a second |
-| [**Paymatch**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/paymatch) | Bank statements (CAMT.053) matched to invoices with explained scores, booked in accounting, dunning for the rest |
-| [**Sync Hub**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/sync-hub) | Two-way store ⇄ CRM sync: OAuth, signed webhooks, conflicts sent to a person, dead-letter replay |
-| [**Chatline**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/chatline) | WhatsApp customer service: tracking and returns by buttons, handoff to a team inbox, the 24-hour rule |
-| [**Accessflow**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/accessflow) | Joiners, movers and leavers from the HR system to Google, Slack and GitHub; offboarding in about 2 seconds |
+| [**Ops Agent**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/ops-agent) | Back-office agent on Claude tool use: refunds and restocks with limits enforced in code, manager approvals, evals |
+| [**Paymatch**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/paymatch) | Bank statements (CAMT.053) matched to invoices with explained scores; reminders for the rest |
+| [**Sync Hub**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/sync-hub) | Two-way store and CRM sync: OAuth, signed webhooks, conflicts sent to a person, dead-letter replay |
+| [**Stock Sync**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/stock-sync) | One stock ledger for Shopify, Amazon and the warehouse |
 
 All of them: [automation-portfolio](https://github.com/basartuncay/automation-portfolio).
 
-#### Agent security
+### A product, code private
 
-I also study how LLM agents fail and how to stop them: [Firebreak](https://github.com/basartuncay/firebreak) (a provenance-aware gateway for MCP), [Cordon](https://github.com/basartuncay/Cordon) (a CaMeL-style agent with an honest evaluation, negative findings included) and [CodeAtlas](https://github.com/basartuncay/CodeAtlas). Write-ups: [basartuncay.github.io](https://basartuncay.github.io/).
+[**KeepPrice**](https://github.com/basartuncay/keepprice-showcase): an inventory and pricing panel for Amazon sellers. The code stays private; the [build log](https://github.com/basartuncay/keepprice-showcase/blob/main/BUILD-LOG.md) shows the work: 344 commits on 15 days, 1,740 automated tests, 57 migrations.
 
-#### Case studies
+### How I work
 
-Four recent projects, each with how I tested it and its honest status, on the [portfolio site](https://basartuncay.github.io/#cases) (private repos, demo on request):
+I direct AI coding agents (Claude Code) and hold the result to tests, independent review and written limits. Before a repository here is opened, it goes through a secret scan of its full history, a file-by-file privacy review and an independent code security audit; what the audit found and fixed is in each release's notes.
 
-- **StillSolved** (launching, domain pending): keeps Apple Support Community answers findable after the forum closes on 20 November 2026. Python stdlib, SQLite FTS5; 164,695 threads indexed and 529 tests as of 19 November.
-- **Service shutdown registry and repo scanner** (launching soon): a registry of announced service shutdowns plus an offline scanner that flags hard-coded deprecated AI model IDs. 216 entries, 214 checked against the vendor’s own page.
-- **certcadence** (launching soon): finds domains whose TLS renewals will break under the shorter certificate caps, from Certificate Transparency history. 69 tests; in a 20 November snapshot, 25 of the DAX 40 main domains were at risk.
-- **Agent company** (private): sandboxed Claude agents on launchd with a constitution, capped budgets and a ledger; phone inbox to sourced notes.
+### Contact
 
-#### Get in touch
-
-Questions about a project? Open an issue on one of the repos above or start from the [portfolio site](https://basartuncay.github.io/#contact).
+Open an issue on any repository above, or start from [basartuncay.github.io](https://basartuncay.github.io/#contact).
