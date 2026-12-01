@@ -54,6 +54,10 @@ All of them: [automation-portfolio](https://github.com/basartuncay/automation-po
 
 [**KeepPrice**](https://github.com/basartuncay/keepprice-showcase): an inventory and pricing panel for Amazon sellers. The code stays private; the [build log](https://github.com/basartuncay/keepprice-showcase/blob/main/BUILD-LOG.md) shows the work: 344 commits on 15 days, 1,740 automated tests, 57 migrations.
 
+### Writing
+
+[I had my own security tool audited before opening it. It took six reviews.](https://basartuncay.github.io/notes/firebreak-six-reviews/) · [I measured before building, and the data stopped my project](https://basartuncay.github.io/notes/measured-before-building/) · [all notes](https://basartuncay.github.io/notes/)
+
 ### How I work
 
 I direct AI coding agents (Claude Code) and hold the result to tests, independent review and written limits. Before a repository here is opened, it goes through a secret scan of its full history, a file-by-file privacy review and an independent code security audit; what the audit found and fixed is in each release's notes.
