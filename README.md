@@ -6,9 +6,9 @@ Every number on this page links to the place where you can check it.
 
 ### Agent security
 
-[**Firebreak**](https://github.com/basartuncay/firebreak)<br>
+[**Firebreak**](https://github.com/basartuncay/firebreak) &nbsp;[![CI](https://github.com/basartuncay/firebreak/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/firebreak/actions/workflows/ci.yml)<br>
 A gateway for MCP that stops untrusted tool output from turning into agent actions. Deterministic rules, human approval for the rest.<br>
-[63 of 73 attacks blocked, 9 of 10 benign tasks allowed, misses listed](https://github.com/basartuncay/firebreak#results) · [npm](https://www.npmjs.com/package/mcp-firebreak) · the source re-opens when an independent security audit, now in its third round, signs it off
+[367 tests](https://github.com/basartuncay/firebreak/tree/main/tests) · [63 of 73 attacks blocked, 9 of 10 benign tasks allowed, misses listed](https://github.com/basartuncay/firebreak#results) · [threat model](https://github.com/basartuncay/firebreak/blob/main/docs/threat-model.md) · [six independent security reviews before the source opened, every finding in the changelog](https://github.com/basartuncay/firebreak/blob/main/CHANGELOG.md) · [npm](https://www.npmjs.com/package/mcp-firebreak)
 
 [**Cordon**](https://github.com/basartuncay/Cordon) &nbsp;[![CI](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml)<br>
 A CaMeL-style mail and calendar agent: provenance tracking plus a policy engine without an LLM in the decision.<br>
