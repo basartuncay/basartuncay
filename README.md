@@ -8,7 +8,7 @@ Every number on this page links to the place where you can check it.
 
 [**Firebreak**](https://github.com/basartuncay/firebreak) &nbsp;[![CI](https://github.com/basartuncay/firebreak/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/firebreak/actions/workflows/ci.yml)<br>
 A gateway for MCP that stops untrusted tool output from turning into agent actions. Deterministic rules, human approval for the rest.<br>
-[367 tests](https://github.com/basartuncay/firebreak/tree/main/tests) · [63 of 73 attacks blocked, 9 of 10 benign tasks allowed, misses listed](https://github.com/basartuncay/firebreak#results) · [threat model](https://github.com/basartuncay/firebreak/blob/main/docs/threat-model.md) · [six independent security reviews before the source opened, every finding in the changelog](https://github.com/basartuncay/firebreak/blob/main/CHANGELOG.md) · [npm](https://www.npmjs.com/package/mcp-firebreak)
+[367 tests](https://github.com/basartuncay/firebreak/tree/main/tests) · [63 of 73 attacks blocked, 9 of 10 benign tasks allowed, misses listed](https://github.com/basartuncay/firebreak#results) · [threat model](https://github.com/basartuncay/firebreak/blob/main/docs/threat-model.md) · [six rounds of security review by AI reviewers that had not written the code, every finding in the changelog](https://github.com/basartuncay/firebreak/blob/main/CHANGELOG.md) · [npm](https://www.npmjs.com/package/mcp-firebreak)
 
 [**Cordon**](https://github.com/basartuncay/Cordon) &nbsp;[![CI](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml)<br>
 A CaMeL-style mail and calendar agent: provenance tracking plus a policy engine without an LLM in the decision.<br>
@@ -60,7 +60,7 @@ All of them: [automation-portfolio](https://github.com/basartuncay/automation-po
 
 ### How I work
 
-I direct AI coding agents (Claude Code) and hold the result to tests, independent review and written limits. Before a repository here is opened, it goes through a secret scan of its full history, a file-by-file privacy review and an independent code security audit; what the audit found and fixed is in each release's notes.
+I direct AI coding agents (Claude Code) and hold the result to tests, review and written limits. Before a repository here is opened, it goes through a secret scan of its full history, a file-by-file privacy review and a code security audit; what the audit found and fixed is in each release's notes. The reviewers are separate AI agents that did not write the code. No outside person has audited these tools yet; an outside review of Firebreak is the next goal.
 
 ### Contact
 
