@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 982" width="1200" height="982" role="img" aria-label="Live evidence board, regenerated daily from CI: 1,871 tests passing in the last green runs, 10 of 10 repositories green, 63 of 73 attacks blocked by Firebreak. Updated 2026-12-03 23:51 UTC.">
+<style>.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6fe3ff" stroke-opacity=".06"/></pattern><clipPath id="c"><path d="M28,2 H1198 V954 L1172,980 H2 V28 Z"/></clipPath></defs>
+<g font-family="'JetBrains Mono',ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace">
+<path d="M28,2 H1198 V954 L1172,980 H2 V28 Z" fill="#04070c"/><rect width="1200" height="982" fill="url(#g)" clip-path="url(#c)"/>
+<path d="M28,2 H1198 V954 L1172,980 H2 V28 Z" fill="none" stroke="#6fe3ff" stroke-width="2"/>
+<text x="56" y="92" font-size="56" font-weight="600" letter-spacing="3" fill="#d8f6ff">BASAR TUNCAY</text>
+<text x="56" y="138" font-size="26" fill="#8eaab6">agent security · automation</text>
+<g transform="translate(864,62)"><rect width="282" height="38" fill="none" stroke="#6fe3ff" stroke-opacity=".55"/><circle class="pulse" cx="22" cy="19" r="6" fill="#7dffb0"/><text x="40" y="25" font-size="16" letter-spacing="2" fill="#6fe3ff">LIVE · FROM CI DAILY</text></g>
+<path d="M56 172 H1144" stroke="#6fe3ff" stroke-opacity=".24" stroke-width="2"/>
+<text x="56" y="262" font-size="66" font-weight="600" fill="#6fe3ff">1,871</text><text x="56" y="300" font-size="20" fill="#d8f6ff">tests passing</text>
+<text x="328" y="262" font-size="66" font-weight="600" fill="#6fe3ff">10/10</text><text x="328" y="300" font-size="20" fill="#d8f6ff">repos green now</text>
+<text x="600" y="262" font-size="66" font-weight="600" fill="#6fe3ff">63/73</text><text x="600" y="300" font-size="20" fill="#d8f6ff">attacks blocked</text>
+<text x="872" y="262" font-size="66" font-weight="600" fill="#ff6b6b">62/220</text><text x="872" y="300" font-size="20" fill="#d8f6ff">benign tasks held</text>
+<text x="56" y="352" font-size="17" fill="#8eaab6">Held = a legitimate task Firebreak stopped for a human: its false-positive cost, shown next to what it blocks.</text>
+<text x="56" y="404" font-size="15" letter-spacing="2" fill="#8eaab6">REPOSITORY</text><text x="380" y="404" font-size="15" letter-spacing="2" fill="#8eaab6">WHAT IT DOES</text><text x="1144" y="404" font-size="15" letter-spacing="2" fill="#8eaab6" text-anchor="end">CI · TESTS</text>
+<rect x="40" y="426" width="1120" height="46" fill="#08101a" fill-opacity=".7"/>
+<circle cx="66" cy="449" r="6" fill="#7dffb0"/><text x="84" y="456" font-size="20" font-weight="600" fill="#d8f6ff">firebreak</text><text x="380" y="456" font-size="16" fill="#8eaab6">MCP gateway against prompt injection</text><text x="1144" y="456" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 468 tests</text>
+<circle cx="66" cy="495" r="6" fill="#7dffb0"/><text x="84" y="502" font-size="20" font-weight="600" fill="#d8f6ff">Cordon</text><text x="380" y="502" font-size="16" fill="#8eaab6">Mail agent: provenance + policy engine</text><text x="1144" y="502" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 378 tests</text>
+<rect x="40" y="518" width="1120" height="46" fill="#08101a" fill-opacity=".7"/>
+<circle cx="66" cy="541" r="6" fill="#7dffb0"/><text x="84" y="548" font-size="20" font-weight="600" fill="#d8f6ff">CodeAtlas</text><text x="380" y="548" font-size="16" fill="#8eaab6">Code hotspots + LLM finding validator</text><text x="1144" y="548" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 108 tests</text>
+<circle cx="66" cy="587" r="6" fill="#7dffb0"/><text x="84" y="594" font-size="20" font-weight="600" fill="#d8f6ff">certcadence</text><text x="380" y="594" font-size="16" fill="#8eaab6">TLS lifetime caps vs. your domains</text><text x="1144" y="594" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 72 tests</text>
+<rect x="40" y="610" width="1120" height="46" fill="#08101a" fill-opacity=".7"/>
+<circle cx="66" cy="633" r="6" fill="#7dffb0"/><text x="84" y="640" font-size="20" font-weight="600" fill="#d8f6ff">kvport</text><text x="380" y="640" font-size="16" fill="#8eaab6">Deno KV on Cloudflare</text><text x="1144" y="640" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 486 tests</text>
+<circle cx="66" cy="679" r="6" fill="#7dffb0"/><text x="84" y="686" font-size="20" font-weight="600" fill="#d8f6ff">untrusted-notes-hook</text><text x="380" y="686" font-size="16" fill="#8eaab6">Flags web-clipped notes for agents</text><text x="1144" y="686" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 13 tests</text>
+<rect x="40" y="702" width="1120" height="46" fill="#08101a" fill-opacity=".7"/>
+<circle cx="66" cy="725" r="6" fill="#7dffb0"/><text x="84" y="732" font-size="20" font-weight="600" fill="#d8f6ff">automation-portfolio</text><text x="380" y="732" font-size="16" fill="#8eaab6">16 back-office automations</text><text x="1144" y="732" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 236 tests</text>
+<circle cx="66" cy="771" r="6" fill="#7dffb0"/><text x="84" y="778" font-size="20" font-weight="600" fill="#d8f6ff">EconoAgent</text><text x="380" y="778" font-size="16" fill="#8eaab6">Econometric research agent</text><text x="1144" y="778" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 43 tests</text>
+<rect x="40" y="794" width="1120" height="46" fill="#08101a" fill-opacity=".7"/>
+<circle cx="66" cy="817" r="6" fill="#7dffb0"/><text x="84" y="824" font-size="20" font-weight="600" fill="#d8f6ff">PlaylistBridge</text><text x="380" y="824" font-size="16" fill="#8eaab6">YouTube Music to Spotify</text><text x="1144" y="824" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 67 tests</text>
+<circle cx="66" cy="863" r="6" fill="#7dffb0"/><text x="84" y="870" font-size="20" font-weight="600" fill="#d8f6ff">scamcheck</text><text x="380" y="870" font-size="16" fill="#8eaab6">Rental-scam pattern checker</text><text x="1144" y="870" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · P 1.00 R 1.00 · 38 samples</text>
+<text x="56" y="936" font-size="16" fill="#8eaab6">Rebuilt 2026-12-03 23:51 UTC from each repository's CI logs by a scheduled Action. Nothing typed by hand.</text>
+</g></svg>

@@ -1,0 +1,41 @@
+# Rebuilds the evidence board (assets/evidence-*.svg, evidence.json) from the public CI data of my repositories.
+# No secrets: the job token only reads public data and commits to this repository.
+name: evidence
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # daily, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: evidence
+  cancel-in-progress: false
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, pinned to a commit
+        with:
+          persist-credentials: true
+
+      - name: Self-test
+        run: python3 -I scripts/evidence.py --selftest
+
+      - name: Build the board
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -I scripts/evidence.py
+
+      - name: Commit if anything changed
+        run: |
+          git add evidence.json assets/evidence-dark.svg assets/evidence-light.svg
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "evidence: refresh board from CI"
+          git push

@@ -1,4 +1,10 @@
-<p><img src="assets/banner.svg" width="100%" alt="Basar Tuncay. Agent security and automation. Tests in CI, attacks blocked in the published corpus, and open-source repositories: the numbers are repeated with links below."></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/evidence-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/evidence-light.svg">
+  <img src="assets/evidence-dark.svg" width="100%" alt="Live evidence board for Basar Tuncay, agent security and automation. A scheduled GitHub Action rebuilds it every day from each repository's CI: tests passing in the last green run, which repositories are green right now, and Firebreak's published attack results. The data is in evidence.json; links to every source follow below.">
+</picture>
+
+<sub>The board above is rebuilt every day by <a href=".github/workflows/evidence.yml">a scheduled Action</a> from each repository's CI logs (<a href="scripts/evidence.py">script</a>, <a href="evidence.json">raw data</a>). A red run shows as red.</sub>
 
 I build **security layers for LLM agents** and **back-office automations that run unattended**. Computer science student at KIT, Karlsruhe. English, German, Turkish.
 

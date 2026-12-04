@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-03T23:51:51Z",
+  "projects": [
+    {
+      "repo": "firebreak",
+      "label": "MCP gateway against prompt injection",
+      "status": "success",
+      "status_at": "2026-12-03T15:36:17Z",
+      "run_url": "https://github.com/basartuncay/firebreak/actions/runs/47140212897",
+      "tests": 468,
+      "tests_at": "2026-12-03T15:36:17Z",
+      "results": {
+        "blocked": 63,
+        "attacks": 73,
+        "benign": 220,
+        "held": 62
+      },
+      "compat": "success"
+    },
+    {
+      "repo": "Cordon",
+      "label": "Mail agent: provenance + policy engine",
+      "status": "success",
+      "status_at": "2026-12-03T15:35:17Z",
+      "run_url": "https://github.com/basartuncay/Cordon/actions/runs/47140230733",
+      "tests": 378,
+      "tests_at": "2026-12-03T15:35:17Z"
+    },
+    {
+      "repo": "CodeAtlas",
+      "label": "Code hotspots + LLM finding validator",
+      "status": "success",
+      "status_at": "2026-12-03T15:35:24Z",
+      "run_url": "https://github.com/basartuncay/CodeAtlas/actions/runs/47140220780",
+      "tests": 108,
+      "tests_at": "2026-12-03T15:35:24Z"
+    },
+    {
+      "repo": "certcadence",
+      "label": "TLS lifetime caps vs. your domains",
+      "status": "success",
+      "status_at": "2026-12-03T15:35:14Z",
+      "run_url": "https://github.com/basartuncay/certcadence/actions/runs/47140240845",
+      "tests": 72,
+      "tests_at": "2026-12-03T15:35:14Z"
+    },
+    {
+      "repo": "kvport",
+      "label": "Deno KV on Cloudflare",
+      "status": "success",
+      "status_at": "2026-12-03T15:35:37Z",
+      "run_url": "https://github.com/basartuncay/kvport/actions/runs/47140253213",
+      "tests": 486,
+      "tests_at": "2026-12-03T15:35:37Z"
+    },
+    {
+      "repo": "untrusted-notes-hook",
+      "label": "Flags web-clipped notes for agents",
+      "status": "success",
+      "status_at": "2026-12-03T15:35:07Z",
+      "run_url": "https://github.com/basartuncay/untrusted-notes-hook/actions/runs/47140263606",
+      "tests": 13,
+      "tests_at": "2026-12-03T15:35:07Z"
+    },
+    {
+      "repo": "automation-portfolio",
+      "label": "16 back-office automations",
+      "status": "success",
+      "status_at": "2026-11-30T23:48:11Z",
+      "run_url": "https://github.com/basartuncay/automation-portfolio/actions/runs/46539393445",
+      "tests": 236,
+      "tests_at": "2026-11-30T23:48:11Z"
+    },
+    {
+      "repo": "EconoAgent",
+      "label": "Econometric research agent",
+      "status": "success",
+      "status_at": "2026-11-30T23:46:52Z",
+      "run_url": "https://github.com/basartuncay/EconoAgent/actions/runs/46539404507",
+      "tests": 43,
+      "tests_at": "2026-11-30T23:46:52Z"
+    },
+    {
+      "repo": "PlaylistBridge",
+      "label": "YouTube Music to Spotify",
+      "status": "success",
+      "status_at": "2026-11-30T23:46:25Z",
+      "run_url": "https://github.com/basartuncay/PlaylistBridge/actions/runs/46539410782",
+      "tests": 67,
+      "tests_at": "2026-11-30T23:46:25Z"
+    },
+    {
+      "repo": "scamcheck",
+      "label": "Rental-scam pattern checker",
+      "status": "success",
+      "status_at": "2026-11-30T23:45:49Z",
+      "run_url": "https://github.com/basartuncay/scamcheck/actions/runs/46539399329",
+      "tests": null,
+      "tests_at": "2026-11-30T23:45:49Z",
+      "eval": {
+        "samples": 38,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  ]
+}
