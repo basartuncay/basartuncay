@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 982" width="1200" height="982" role="img" aria-label="Live evidence board, regenerated daily from CI: 1,881 tests passing in the last green runs, 10 of 10 repositories green, 64 of 74 attacks blocked by Firebreak. Updated 2026-12-05 14:27 UTC.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 982" width="1200" height="982" role="img" aria-label="Live evidence board, regenerated daily from CI: 1,881 tests passing in the last green runs, 10 of 10 repositories green, 64 of 74 attacks blocked by Firebreak. Updated 2026-12-06 14:28 UTC.">
 <style>.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
 <defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6fe3ff" stroke-opacity=".06"/></pattern><clipPath id="c"><path d="M28,2 H1198 V954 L1172,980 H2 V28 Z"/></clipPath></defs>
 <g font-family="'JetBrains Mono',ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace">
@@ -29,5 +29,5 @@
 <rect x="40" y="794" width="1120" height="46" fill="#08101a" fill-opacity=".7"/>
 <circle cx="66" cy="817" r="6" fill="#7dffb0"/><text x="84" y="824" font-size="20" font-weight="600" fill="#d8f6ff">PlaylistBridge</text><text x="380" y="824" font-size="16" fill="#8eaab6">YouTube Music to Spotify</text><text x="1144" y="824" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · 67 tests</text>
 <circle cx="66" cy="863" r="6" fill="#7dffb0"/><text x="84" y="870" font-size="20" font-weight="600" fill="#d8f6ff">scamcheck</text><text x="380" y="870" font-size="16" fill="#8eaab6">Rental-scam pattern checker</text><text x="1144" y="870" font-size="17" fill="#d8f6ff" text-anchor="end"><tspan fill="#7dffb0">green</tspan> · P 1.00 R 1.00 · 38 samples</text>
-<text x="56" y="936" font-size="16" fill="#8eaab6">Rebuilt 2026-12-05 14:27 UTC from each repository's CI logs by a scheduled Action. Nothing typed by hand.</text>
+<text x="56" y="936" font-size="16" fill="#8eaab6">Rebuilt 2026-12-06 14:28 UTC from each repository's CI logs by a scheduled Action. Nothing typed by hand.</text>
 </g></svg>
