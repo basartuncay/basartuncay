@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T17:05:44Z",
+  "generated_at": "2026-12-08T16:48:07Z",
   "projects": [
     {
       "repo": "firebreak",
       "label": "MCP gateway against prompt injection",
       "status": "success",
-      "status_at": "2026-12-04T22:29:51Z",
-      "run_url": "https://github.com/basartuncay/firebreak/actions/runs/47438375081",
-      "tests": 478,
-      "tests_at": "2026-12-04T22:29:51Z",
+      "status_at": "2026-12-08T15:36:28Z",
+      "run_url": "https://github.com/basartuncay/firebreak/actions/runs/48095221083",
+      "tests": 487,
+      "tests_at": "2026-12-08T15:36:28Z",
       "results": {
         "blocked": 64,
         "attacks": 74,
