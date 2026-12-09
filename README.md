@@ -62,6 +62,10 @@ All of them: [automation-portfolio](https://github.com/basartuncay/automation-po
 
 [**KeepPrice**](https://github.com/basartuncay/keepprice-showcase): an inventory and pricing panel for Amazon sellers. The code stays private; the [build log](https://github.com/basartuncay/keepprice-showcase/blob/main/BUILD-LOG.md) shows the work: 344 commits on 15 days, 1,740 automated tests, 57 migrations.
 
+### Outside this account
+
+Firebreak is listed in two awesome-mcp-servers lists ([TensorBlock](https://github.com/TensorBlock/awesome-mcp-servers/pull/8039), [Sagargupta16](https://github.com/Sagargupta16/awesome-mcp-servers/pull/733)) and on the [awesome-ai-security-tools watchlist](https://github.com/scadastrangelove/awesome-ai-security-tools/blob/c2cb23483db469e7bd9925a81119591198b0edd7/WATCHLIST.md#L87); the six-reviews note is in [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security/pull/515). While building kvport I found that Deno KV's `enqueue()` writes `keysIfUndelivered` keys that `get()` and `delete()` then reject: [denoland/deno#37311](https://github.com/denoland/deno/issues/37311).
+
 ### Writing
 
 [I had my own security tool audited before opening it. It took six reviews.](https://basartuncay.github.io/notes/firebreak-six-reviews/) · [I measured before building, and the data stopped my project](https://basartuncay.github.io/notes/measured-before-building/) · [all notes](https://basartuncay.github.io/notes/)
