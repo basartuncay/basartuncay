@@ -8,7 +8,7 @@
 
 I build **security layers for LLM agents** and **back-office automations that run unattended**. Computer science student at KIT, Karlsruhe. English, German, Turkish.
 
-I am a working student in application development at Omexom (since 2026). Before that I spent a year at 1&1 as a working student in quality assurance and test automation.
+I am a working student in application development since 2026. Before that I spent a year as a working student in quality assurance and test automation.
 
 Every number on this page links to the place where you can check it.
 
