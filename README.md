@@ -4,76 +4,53 @@
   <img src="assets/evidence-dark.svg" width="100%" alt="Live evidence board for Basar Tuncay, agent security and automation. A scheduled GitHub Action rebuilds it every day from each repository's CI: tests passing in the last green run, which repositories are green right now, and Firebreak's published attack results. The data is in evidence.json; links to every source follow below.">
 </picture>
 
-<sub>The board above is rebuilt every day by <a href=".github/workflows/evidence.yml">a scheduled Action</a> from each repository's CI logs (<a href="scripts/evidence.py">script</a>, <a href="evidence.json">raw data</a>). A red run shows as red.</sub>
+<sub>Rebuilt every day by <a href=".github/workflows/evidence.yml">a scheduled Action</a> from each repository's CI (<a href="scripts/evidence.py">script</a>, <a href="evidence.json">raw data</a>). A red run shows as red.</sub>
 
-I build **security layers for LLM agents** and **back-office automations that run unattended**. Computer science student at KIT, Karlsruhe. English, German, Turkish.
+I build tools that put a claim to the test, and I publish the answer when I was wrong too. Computer science student at KIT, Karlsruhe, and working student in application development at Omexom; before that, a year in quality assurance and test automation at 1&1. English, German, Turkish.
 
-I am a working student in application development since 2026. Before that I spent a year as a working student in quality assurance and test automation.
+### Start here
 
-Every number on this page links to the place where you can check it.
+**[Firebreak](https://github.com/basartuncay/firebreak)** stops text from outside from steering an AI agent. It blocks 64 of 74 attacks and also holds up 66 of 220 harmless tasks. Tested every week against eleven real MCP servers. [Results](https://github.com/basartuncay/firebreak/blob/main/docs/results.md) · [Threat model](https://github.com/basartuncay/firebreak/blob/main/docs/threat-model.md)
 
-### Agent security
+**[Forecourt](https://github.com/basartuncay/forecourt)** reads German inflation off the petrol pump before the office publishes it. The typical miss fell from 0.44 to 0.35 points, most of it in two months of 2022. [Set the sign](https://basartuncay.github.io/forecourt/)
 
-[**Firebreak**](https://github.com/basartuncay/firebreak) &nbsp;[![CI](https://github.com/basartuncay/firebreak/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/firebreak/actions/workflows/ci.yml) [![Compatibility matrix](https://github.com/basartuncay/firebreak/actions/workflows/compat.yml/badge.svg)](https://github.com/basartuncay/firebreak/actions/workflows/compat.yml)<br>
-A gateway for MCP that stops untrusted tool output from turning into agent actions. Deterministic rules, human approval for the rest.<br>
-[487 tests](https://github.com/basartuncay/firebreak/tree/main/tests) · [64 of 74 attacks blocked; of 220 benign tasks 66 are held, and the page says which](https://github.com/basartuncay/firebreak/blob/main/docs/results.md) · [tested weekly against eleven real MCP servers, failures listed](https://github.com/basartuncay/firebreak/blob/main/docs/compatibility.md) · [comparison with other guards pre-registered before any run](https://github.com/basartuncay/firebreak/blob/main/docs/benchmark-preregistration.md) · [threat model](https://github.com/basartuncay/firebreak/blob/main/docs/threat-model.md) · [every bypass found so far, in the changelog](https://github.com/basartuncay/firebreak/blob/main/CHANGELOG.md) · [npm](https://www.npmjs.com/package/mcp-firebreak)
+**[kvport](https://github.com/basartuncay/kvport)** moves Deno KV apps to Cloudflare, checked with 153 cases against real Deno and workerd. It is still an alpha. [What works and what differs](https://github.com/basartuncay/kvport/blob/main/COMPAT.md)
 
-[**Cordon**](https://github.com/basartuncay/Cordon) &nbsp;[![CI](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/Cordon/actions/workflows/ci.yml)<br>
-A CaMeL-style mail and calendar agent: provenance tracking plus a policy engine without an LLM in the decision.<br>
-[378 tests](https://github.com/basartuncay/Cordon/tree/main/tests) · [results, negative findings included](https://github.com/basartuncay/Cordon/blob/main/docs/results.md) · [predictions registered before the runs](https://github.com/basartuncay/Cordon/blob/main/docs/preregistration-v0.2.1.md)
+**[automation-portfolio](https://github.com/basartuncay/automation-portfolio)** holds back-office systems for shops, invoices and stock: payments matched to invoices, one stock ledger for several shops, a refund agent with limits in code. Tested end to end in Docker. [Watch 16 of them run](https://basartuncay.github.io/automation/)
 
-[**CodeAtlas**](https://github.com/basartuncay/CodeAtlas) &nbsp;[![CI](https://github.com/basartuncay/CodeAtlas/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/CodeAtlas/actions/workflows/ci.yml)<br>
-Dependency graph, coupling and Git churn fused into one hotspot score. A validator rejects LLM findings whose cited module or number does not match the computed model.<br>
-[108 tests](https://github.com/basartuncay/CodeAtlas/actions/workflows/ci.yml) · [4 decision records](https://github.com/basartuncay/CodeAtlas/tree/main/docs/adr) · analyses itself in CI
+### More work
 
-What I claim and what I do not: these tools reduce a measured attack rate on a published corpus. None of them "solves" prompt injection, and each README has a limits section.
+**AI and package security**
 
-### Infrastructure tools
+- [Cordon](https://github.com/basartuncay/Cordon): a mail and calendar agent that tracks where each text came from; [results](https://github.com/basartuncay/Cordon/blob/main/docs/results.md), negative ones included
+- [untrusted-notes-hook](https://github.com/basartuncay/untrusted-notes-hook): tells Claude Code when a note came from the web, so its text is treated as data
 
-[**certcadence**](https://github.com/basartuncay/certcadence) &nbsp;[![ci](https://github.com/basartuncay/certcadence/actions/workflows/ci.yml/badge.svg)](https://github.com/basartuncay/certcadence/actions/workflows/ci.yml)<br>
-Says which of your domains will break when TLS certificate lifetimes shrink (200, 100, 47 days), read from Certificate Transparency logs and a live handshake. Python standard library only.<br>
-[72 tests](https://github.com/basartuncay/certcadence/tree/main/tests) · [how the inference works, and its limits](https://github.com/basartuncay/certcadence#how-the-inference-works)
+**Markets and economics**
 
-[**kvport**](https://github.com/basartuncay/kvport) &nbsp;[![test](https://github.com/basartuncay/kvport/actions/workflows/test.yml/badge.svg)](https://github.com/basartuncay/kvport/actions/workflows/test.yml)<br>
-Moves Deno KV apps to Cloudflare: a `Deno.Kv`-compatible client on a SQLite Durable Object, plus a CLI to scan, export, import and verify.<br>
-[153 conformance cases run against real Deno and against workerd](https://github.com/basartuncay/kvport/blob/main/COMPAT.md) · 274 Deno tests and 212 workerd tests
+- [EconoAgent](https://github.com/basartuncay/EconoAgent): an agent that fetches market data, fits a volatility model and writes a report
 
-### Automation
+**Tools**
 
-**[Watch 16 systems running](https://basartuncay.github.io/automation/)**: each one recorded from the real software and tested end to end in Docker. The source of all 31 projects is open: [47 CI jobs](https://github.com/basartuncay/automation-portfolio/actions/workflows/tests.yml), 236 unit tests plus the Docker end-to-end runs.
-
-| System | What it does |
-|---|---|
-| [**Ops Agent**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/ops-agent) | Back-office agent on Claude tool use: refunds and restocks with limits enforced in code, manager approvals, evals |
-| [**Paymatch**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/paymatch) | Bank statements (CAMT.053) matched to invoices with explained scores; reminders for the rest |
-| [**Sync Hub**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/sync-hub) | Two-way store and CRM sync: OAuth, signed webhooks, conflicts sent to a person, dead-letter replay |
-| [**Stock Sync**](https://github.com/basartuncay/automation-portfolio/tree/main/projects/stock-sync) | One stock ledger for Shopify, Amazon and the warehouse |
-
-All of them: [automation-portfolio](https://github.com/basartuncay/automation-portfolio).
-
-### Also open
-
-- [**scamcheck**](https://github.com/basartuncay/scamcheck) ([live](https://flatscamcheck.de)): paste a flat ad or a message and see which known rental-scam patterns it contains, each with an official source. Runs fully in the browser and sends nothing anywhere.
-- [**untrusted-notes-hook**](https://github.com/basartuncay/untrusted-notes-hook): a Claude Code hook that tells the agent when a note came from the web, so its text is treated as data. Standard library only, [13 tests](https://github.com/basartuncay/untrusted-notes-hook/actions/workflows/ci.yml).
-- [**EconoAgent**](https://github.com/basartuncay/EconoAgent): an agent on Claude tool use that fetches market data, fits ARMA-EGARCH and writes a report. [43 tests](https://github.com/basartuncay/EconoAgent/actions/workflows/ci.yml). Research and education only.
-- [**PlaylistBridge**](https://github.com/basartuncay/PlaylistBridge): moves a YouTube Music playlist to Spotify with fuzzy matching and resumable runs. [67 tests](https://github.com/basartuncay/PlaylistBridge/actions/workflows/ci.yml).
-
-### A product, code private
-
-[**KeepPrice**](https://github.com/basartuncay/keepprice-showcase): an inventory and pricing panel for Amazon sellers. The code stays private; the [build log](https://github.com/basartuncay/keepprice-showcase/blob/main/BUILD-LOG.md) shows the work: 344 commits on 15 days, 1,740 automated tests, 57 migrations.
+- [certcadence](https://github.com/basartuncay/certcadence): which of your domains will break when TLS certificates expire sooner
+- [CodeAtlas](https://github.com/basartuncay/CodeAtlas): finds the risky spots in a codebase and rejects AI findings whose numbers do not match
+- [scamcheck](https://github.com/basartuncay/scamcheck) ([live](https://flatscamcheck.de)): checks a flat ad for known rental scams, in the browser only
+- [PlaylistBridge](https://github.com/basartuncay/PlaylistBridge): moves a YouTube Music playlist to Spotify
+- [KeepPrice](https://github.com/basartuncay/keepprice-showcase): stock and prices for Amazon sellers; private code, open [build log](https://github.com/basartuncay/keepprice-showcase/blob/main/BUILD-LOG.md)
 
 ### Outside this account
 
-Firebreak is listed in two awesome-mcp-servers lists ([TensorBlock](https://github.com/TensorBlock/awesome-mcp-servers/pull/8039), [Sagargupta16](https://github.com/Sagargupta16/awesome-mcp-servers/pull/733)) and on the [awesome-ai-security-tools watchlist](https://github.com/scadastrangelove/awesome-ai-security-tools/blob/c2cb23483db469e7bd9925a81119591198b0edd7/WATCHLIST.md#L87); the six-reviews note is in [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security/pull/515). While building kvport I found that Deno KV's `enqueue()` writes `keysIfUndelivered` keys that `get()` and `delete()` then reject: [denoland/deno#37311](https://github.com/denoland/deno/issues/37311).
+Firebreak is listed by [TensorBlock](https://github.com/TensorBlock/awesome-mcp-servers/pull/8039) and [Sagargupta16](https://github.com/Sagargupta16/awesome-mcp-servers/pull/733), and my note on its six reviews by [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security/pull/515). While building kvport I found a queue problem in Deno KV and [reported it](https://github.com/denoland/deno/issues/37311).
 
 ### Writing
 
-[I had my own security tool audited before opening it. It took six reviews.](https://basartuncay.github.io/notes/firebreak-six-reviews/) · [I measured before building, and the data stopped my project](https://basartuncay.github.io/notes/measured-before-building/) · [all notes](https://basartuncay.github.io/notes/)
+- [I had my own security tool audited before opening it. It took six reviews.](https://basartuncay.github.io/notes/firebreak-six-reviews/)
+- [I measured before building, and the data stopped my project](https://basartuncay.github.io/notes/measured-before-building/)
+- [All notes](https://basartuncay.github.io/notes/)
 
 ### How I work
 
-I direct AI coding agents (Claude Code) and hold the result to tests, review and written limits. Before a repository here is opened, it goes through a secret scan of its full history, a file-by-file privacy review and a code security audit; what the audit found and fixed is in each release's notes. The reviewers are separate AI agents that did not write the code. No outside person has audited these tools yet; an outside review of Firebreak is the next goal.
+I direct AI coding agents (Claude Code) and hold the result to tests, separate reviews and written limits. The reviewers are AI agents that did not write the code. No outside person has audited these tools yet.
 
-### Contact
+[Contact](https://basartuncay.github.io/#contact)
 
-Open an issue on any repository above, or start from [basartuncay.github.io](https://basartuncay.github.io/#contact).
+<sub>Nothing here is investment advice.</sub>
